@@ -1,0 +1,12 @@
+project     = "lz"
+environment = "dev"
+location    = "germanywestcentral"
+
+# Your own egress IP(s) for admin access — never commit real values.
+allowed_admin_ips = ["203.0.113.10/32"]
+
+tags = {
+  costCenter = "demo"
+  owner      = "your-name"
+  managedBy  = "terraform"
+}

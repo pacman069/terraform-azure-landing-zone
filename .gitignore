@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive values
+*.tfvars
+!*.tfvars.example
+backend.hcl
+
+# Plans
+*.tfplan
+plan.out
+
+# IDE
+.idea/
+.vscode/
